@@ -16,14 +16,14 @@ return new class extends Migration
         Schema::create('soldier_services', function (Blueprint $table) {
             $table->id();
 
-            $table->unsignedBigInteger('soldier_id') -> unique();
+            $table->unsignedBigInteger('soldier_id');
             $table->foreign('soldier_id')
                 ->references('id')
                 ->on('soldiers')
                 ->onDelete('cascade')
                 ->onUpdate('cascade');
 
-            $table->unsignedBigInteger('service_id') -> unique();
+            $table->unsignedBigInteger('service_id');
             $table->foreign('service_id')
                 ->references('id')
                 ->on('services')

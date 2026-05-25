@@ -7,15 +7,16 @@ use App\Models\quarters;
 use App\Models\armyCorp;
 use App\Models\companie;
 use App\Models\service;
+use App\Models\soldier;
 use App\Models\soldierService;
+
 
 
 class ConsultasController extends Controller
 {
-    
 
-    public function Quarter() {
-        $quarter = quarters::all();
+    public function Quarter () {
+        $quarter = quarters::find(1);
         return $quarter;
     }
 
@@ -25,12 +26,12 @@ class ConsultasController extends Controller
     }
 
     public function Company() {
-        $company = companie::all();
+        $company = companie::find(2);
         return $company;
     }
 
     public function Service() {
-        $service = service::all();
+        $service = service::find(2);
         return $service;
     }
 
@@ -38,5 +39,12 @@ class ConsultasController extends Controller
         $soldier = soldierService::all();
         return $soldier;
     }
+    public function SoldierService() {
+        $soldierService = soldierService::all();
+        return $soldierService;
+    }
+
+
+
 
 }

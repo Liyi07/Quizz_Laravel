@@ -19,24 +19,24 @@ return new class extends Migration
 
 
 
-           $table->unsignedBigInteger('armyCorp_id');
-            $table->foreign('armyCorp_id')
+           $table->unsignedBigInteger('army_corp_id');
+            $table->foreign('army_corp_id')
                 ->references('id')
-                ->on('armyCorp')
+                ->on('army_corps')
                 ->onDelete('cascade')
                 ->onUpdate('cascade');
 
             $table->unsignedBigInteger('quarter_id');
             $table->foreign('quarter_id')
                 ->references('id')
-                ->on('quarter')
+                ->on('quarters')
                 ->onDelete('cascade')
                 ->onUpdate('cascade');
                             
             $table->unsignedBigInteger('company_id');
             $table->foreign('company_id')
                 ->references('id')
-                ->on('company')
+                ->on('companies')
                 ->onDelete('cascade')
                 ->onUpdate('cascade');
             
